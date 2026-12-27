@@ -1,46 +1,44 @@
-\# FT-891 Commander
+# FT-891 Commander
 
+A modern Windows control and logging application for the **Yaesu FT-891** transceiver.
 
+![FT-891 Commander](screenshots/main.png)
 
-A modern control and logging program for the Yaesu FT-891 transceiver.
+## Features
 
+- Full CAT control of the FT-891
+- Real-time S-meter, power, SWR, ALC, and audio levels
+- Built-in WebSDR / waterfall with click-to-tune
+- POTA spotting and integration
+- Logging with automatic QRZ.com upload
+- Voice audio interface (PTT + monitoring)
+- Multiple radio menus and controls
+- Clean modern interface with themes
+- Single-file installer for easy installation
 
+## Download
 
-\## Features
+Go to the **[Releases](https://github.com/ApexTheElitist/FT891-Commander/releases)** page and download the latest installer (`FT-891_Commander_Setup.exe`).
 
-\- Full radio control
+## Screenshots
 
-\- Built-in WebSDR / waterfall
+| Main Window | Waterfall / WebSDR |
+|-------------|--------------------|
+| ![Main](screenshots/main.png) | ![Waterfall](screenshots/waterfall.png) |
 
-\- POTA support
+| Logbook | Radio Controls |
+|---------|----------------|
+| ![Logbook](screenshots/logbook.png) | ![Controls](screenshots/controls.png) |
 
-\- Logging + QRZ upload
+## Requirements
 
-\- Voice audio interface
+- Windows 10 or 11 (64-bit)
+- Yaesu FT-891 connected via USB (or compatible CAT interface)
 
-\- And more...
+## Running from Source
 
-
-
-\## Download
-
-
-
-Go to the \[Releases](../../releases) page to download the latest Windows installer.
-
-
-
-\## Running from source
-
-1\. Create a virtual environment
-
-2\. `pip install PySide6>=6.6 pyserial>=3.5 sounddevice>=0.5 numpy>=1.26 requests>=2.31
-
-3\. `python main.py`
-
-If you have any issues or want to revamp this program feel free, all I ask is that you give credit to me somewhere in your program.
-
-
-73
-KF0WVO
-
+1. Clone the repository
+2. Create and activate a virtual environment
+3. Install dependencies:
+   ```bash
+   pip install PySide6 pyserial
