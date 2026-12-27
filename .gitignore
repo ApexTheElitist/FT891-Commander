@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Inno Setup
+Installer/
+*.iss~
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+
+# Config / user data (optional – remove if you want to share default config)
+# *.json
+# config.ini
+
+# IDE
+.vscode/
+.idea/
